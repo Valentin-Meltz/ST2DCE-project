@@ -1,0 +1,96 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "task-api.alerts",
+        "file": "/etc/prometheus/rules/prometheus-monitoring-kube-prometheus-prometheus-rulefiles-0/monitoring-task-api-alerts-067330a8-4051-4f93-88c4-7d90dbcc58ae.yaml",
+        "rules": [
+          {
+            "state": "inactive",
+            "name": "TaskAPIHighErrorRate",
+            "query": "(sum(rate(http_requests_total{namespace=\"task-api\",service=\"task-api\",status_code=~\"5..\"}[2m])) / sum(rate(http_requests_total{namespace=\"task-api\",service=\"task-api\"}[2m]))) > 0.05",
+            "duration": 60,
+            "keepFiringFor": 0,
+            "labels": {
+              "service": "task-api",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "More than 5% of HTTP requests are returning\nserver errors for at least one minute.\nCurrent error ratio: {{ $value }}.\n",
+              "runbook": "docs/runbook.md#high-http-error-rate",
+              "summary": "Task API high HTTP error rate"
+            },
+            "alerts": [],
+            "health": "ok",
+            "evaluationTime": 0.000871,
+            "lastEvaluation": "2026-12-14T12:53:06.855260713Z",
+            "type": "alerting"
+          },
+          {
+            "state": "firing",
+            "name": "TaskAPIHighLatency",
+            "query": "histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{namespace=\"task-api\",service=\"task-api\"}[2m]))) > 0.5",
+            "duration": 60,
+            "keepFiringFor": 0,
+            "labels": {
+              "service": "task-api",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "The P95 response latency has exceeded\n500 milliseconds for at least one minute.\nCurrent P95 latency: {{ $value }} seconds.\n",
+              "runbook": "docs/runbook.md#high-response-latency",
+              "summary": "Task API high response latency"
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "TaskAPIHighLatency",
+                  "service": "task-api",
+                  "severity": "warning"
+                },
+                "annotations": {
+                  "description": "The P95 response latency has exceeded\n500 milliseconds for at least one minute.\nCurrent P95 latency: 2.425 seconds.\n",
+                  "runbook": "docs/runbook.md#high-response-latency",
+                  "summary": "Task API high response latency"
+                },
+                "state": "firing",
+                "activeAt": "2026-12-14T12:31:26.492522236Z",
+                "value": "2.425e+00"
+              }
+            ],
+            "health": "ok",
+            "evaluationTime": 0.001866042,
+            "lastEvaluation": "2026-12-14T12:53:06.856138421Z",
+            "type": "alerting"
+          },
+          {
+            "state": "inactive",
+            "name": "TaskAPIReplicaUnavailable",
+            "query": "(sum(up{namespace=\"task-api\",service=\"task-api\"}) or vector(0)) < 2",
+            "duration": 60,
+            "keepFiringFor": 0,
+            "labels": {
+              "service": "task-api",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Fewer than two Task API replicas are\nsuccessfully scraped by Prometheus.\nAvailable replicas: {{ $value }}.\n",
+              "runbook": "docs/runbook.md#replica-unavailable",
+              "summary": "Task API replica unavailable"
+            },
+            "alerts": [],
+            "health": "ok",
+            "evaluationTime": 0.0004315,
+            "lastEvaluation": "2026-12-14T12:53:06.858041796Z",
+            "type": "alerting"
+          }
+        ],
+        "interval": 15,
+        "limit": 0,
+        "evaluationTime": 0.003425167,
+        "lastEvaluation": "2026-12-14T12:53:06.855123046Z"
+      }
+    ]
+  }
+}

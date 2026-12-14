@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "TaskAPIHighErrorRate",
+          "service": "task-api",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "More than 5% of HTTP requests are returning\nserver errors for at least one minute.\nCurrent error ratio: 0.1756778149504501.\n",
+          "runbook": "docs/runbook.md#high-http-error-rate",
+          "summary": "Task API high HTTP error rate"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-14T12:12:56.492522236Z",
+        "value": "1.756778149504501e-01"
+      },
+      {
+        "labels": {
+          "alertname": "TaskAPIHighLatency",
+          "service": "task-api",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "The P95 response latency has exceeded\n500 milliseconds for at least one minute.\nCurrent P95 latency: 2.425 seconds.\n",
+          "runbook": "docs/runbook.md#high-response-latency",
+          "summary": "Task API high response latency"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-14T12:12:26.492522236Z",
+        "value": "2.425e+00"
+      }
+    ]
+  }
+}

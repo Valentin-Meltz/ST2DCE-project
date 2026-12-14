@@ -1,0 +1,36 @@
+==========================================
+  TASK API - OBSERVABILITY VALIDATION
+==========================================
+Date: Mon Dec 14 13:57:44 CET 2026
+Context: kind-st2dce-dev
+
+[0;32m[PASS][0m T01 - Kubernetes nodes ready
+[0;32m[PASS][0m T02 - Two Task API replicas available
+[0;31m[FAIL][0m T03 - API health
+[0;31m[FAIL][0m T04 - API readiness
+[0;31m[FAIL][0m T05 - Prometheus ready
+[0;31m[FAIL][0m T06 - Two healthy Prometheus targets
+[0;31m[FAIL][0m T07 - HTTP metrics
+[0;31m[FAIL][0m T08 - Latency metrics
+[0;31m[FAIL][0m T09 - PostgreSQL metrics
+[0;31m[FAIL][0m T10 - Grafana health
+[0;31m[FAIL][0m T11 - Grafana dashboard
+[0;31m[FAIL][0m T12 - Prometheus datasource
+[0;31m[FAIL][0m T13 - SLI computable
+[0;31m[FAIL][0m T14 - SLO computable
+[0;31m[FAIL][0m T15 - Three healthy alert rules
+[0;31m[FAIL][0m T16 - Alertmanager ready
+[0;31m[FAIL][0m T17 - Loki API available
+[0;32m[PASS][0m T18 - Alloy available
+[0;31m[FAIL][0m T19 - Centralized logs
+[0;31m[FAIL][0m T20 - Structured HTTP logs
+[0;31m[FAIL][0m T21 - Logs from both replicas
+[0;31m[FAIL][0m T22 - Loki datasource
+
+==========================================
+                 SUMMARY
+==========================================
+[0;32mPassed: 3[0m
+[0;31mFailed: 19[0m
+Total: 22
+[0;31mVALIDATION FAILED[0m

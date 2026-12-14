@@ -1,0 +1,60 @@
+[
+  {
+    "annotations": {
+      "description": "The P95 response latency has exceeded\n500 milliseconds for at least one minute.\nCurrent P95 latency: 2.425 seconds.\n",
+      "runbook": "docs/runbook.md#high-response-latency",
+      "summary": "Task API high response latency"
+    },
+    "endsAt": "2026-12-14T12:18:41.492Z",
+    "fingerprint": "346e78ddbefdb710",
+    "receivers": [
+      {
+        "name": "null"
+      }
+    ],
+    "startsAt": "2026-12-14T12:13:26.492Z",
+    "status": {
+      "inhibitedBy": [],
+      "mutedBy": [],
+      "silencedBy": [],
+      "state": "active"
+    },
+    "updatedAt": "2026-12-14T12:14:49.138Z",
+    "generatorURL": "http://monitoring-kube-prometheus-prometheus.monitoring:9090/graph?g0.expr=histogram_quantile%280.95%2C+sum+by+%28le%29+%28rate%28http_request_duration_seconds_bucket%7Bnamespace%3D%22task-api%22%2Cservice%3D%22task-api%22%7D%5B2m%5D%29%29%29+%3E+0.5&g0.tab=1",
+    "labels": {
+      "alertname": "TaskAPIHighLatency",
+      "prometheus": "monitoring/monitoring-kube-prometheus-prometheus",
+      "service": "task-api",
+      "severity": "warning"
+    }
+  },
+  {
+    "annotations": {
+      "description": "More than 5% of HTTP requests are returning\nserver errors for at least one minute.\nCurrent error ratio: 0.2567564680386518.\n",
+      "runbook": "docs/runbook.md#high-http-error-rate",
+      "summary": "Task API high HTTP error rate"
+    },
+    "endsAt": "2026-12-14T12:19:11.492Z",
+    "fingerprint": "e39c6fb8f05a9eb7",
+    "receivers": [
+      {
+        "name": "null"
+      }
+    ],
+    "startsAt": "2026-12-14T12:13:56.492Z",
+    "status": {
+      "inhibitedBy": [],
+      "mutedBy": [],
+      "silencedBy": [],
+      "state": "active"
+    },
+    "updatedAt": "2026-12-14T12:15:19.125Z",
+    "generatorURL": "http://monitoring-kube-prometheus-prometheus.monitoring:9090/graph?g0.expr=%28sum%28rate%28http_requests_total%7Bnamespace%3D%22task-api%22%2Cservice%3D%22task-api%22%2Cstatus_code%3D~%225..%22%7D%5B2m%5D%29%29+%2F+sum%28rate%28http_requests_total%7Bnamespace%3D%22task-api%22%2Cservice%3D%22task-api%22%7D%5B2m%5D%29%29%29+%3E+0.05&g0.tab=1",
+    "labels": {
+      "alertname": "TaskAPIHighErrorRate",
+      "prometheus": "monitoring/monitoring-kube-prometheus-prometheus",
+      "service": "task-api",
+      "severity": "critical"
+    }
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "annotations": {
+      "description": "Fewer than two Task API replicas are\nsuccessfully scraped by Prometheus.\nAvailable replicas: 1.\n",
+      "runbook": "docs/runbook.md#replica-unavailable",
+      "summary": "Task API replica unavailable"
+    },
+    "endsAt": "2026-12-14T13:26:26.492Z",
+    "fingerprint": "f54c2ee4f393d239",
+    "receivers": [
+      {
+        "name": "null"
+      }
+    ],
+    "startsAt": "2026-12-14T13:19:56.492Z",
+    "status": {
+      "inhibitedBy": [],
+      "mutedBy": [],
+      "silencedBy": [],
+      "state": "active"
+    },
+    "updatedAt": "2026-12-14T13:22:36.864Z",
+    "generatorURL": "http://monitoring-kube-prometheus-prometheus.monitoring:9090/graph?g0.expr=%28sum%28up%7Bnamespace%3D%22task-api%22%2Cservice%3D%22task-api%22%7D%29+or+vector%280%29%29+%3C+2&g0.tab=1",
+    "labels": {
+      "alertname": "TaskAPIReplicaUnavailable",
+      "prometheus": "monitoring/monitoring-kube-prometheus-prometheus",
+      "service": "task-api",
+      "severity": "critical"
+    }
+  }
+]

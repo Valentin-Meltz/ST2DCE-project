@@ -1,0 +1,24 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+
+metadata:
+  name: task-api
+  namespace: monitoring
+  labels:
+    app: task-api
+
+spec:
+  namespaceSelector:
+    matchNames:
+      - task-api
+
+  selector:
+    matchLabels:
+      app: task-api
+
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 15s
+      scrapeTimeout: 10s
+      scheme: http
