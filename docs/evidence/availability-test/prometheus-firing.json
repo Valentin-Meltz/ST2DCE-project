@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "TaskAPIReplicaUnavailable",
+          "service": "task-api",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Fewer than two Task API replicas are\nsuccessfully scraped by Prometheus.\nAvailable replicas: 1.\n",
+          "runbook": "docs/runbook.md#replica-unavailable",
+          "summary": "Task API replica unavailable"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-14T13:18:56.492522236Z",
+        "value": "1e+00"
+      }
+    ]
+  }
+}

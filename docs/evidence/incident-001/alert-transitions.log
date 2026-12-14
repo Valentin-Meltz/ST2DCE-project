@@ -1,0 +1,25 @@
+2026-12-14T12:13:57Z
+TaskAPIHighErrorRate	pending	ok
+TaskAPIHighLatency	firing	ok
+TaskAPIReplicaUnavailable	inactive	ok
+
+2026-12-14T12:14:12Z
+TaskAPIHighErrorRate	firing	ok
+TaskAPIHighLatency	firing	ok
+TaskAPIReplicaUnavailable	inactive	ok
+
+2026-12-14T12:14:27Z
+TaskAPIHighErrorRate	firing	ok
+TaskAPIHighLatency	firing	ok
+TaskAPIReplicaUnavailable	inactive	ok
+
+2026-12-14T12:14:42Z
+TaskAPIHighErrorRate	firing	ok
+TaskAPIHighLatency	firing	ok
+TaskAPIReplicaUnavailable	inactive	ok
+
+2026-12-14T12:14:57Z
+TaskAPIHighErrorRate	firing	ok
+TaskAPIHighLatency	firing	ok
+TaskAPIReplicaUnavailable	inactive	ok
+

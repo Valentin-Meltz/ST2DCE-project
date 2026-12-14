@@ -1,0 +1,4 @@
+NAME                        READY   STATUS    RESTARTS   AGE    IP           NODE                       NOMINATED NODE   READINESS GATES
+postgres-0                  1/1     Running   0          148m   10.244.0.8   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-dmvsh   1/1     Running   0          148m   10.244.0.6   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-psh4x   1/1     Running   0          148m   10.244.0.5   st2dce-dev-control-plane   <none>           <none>

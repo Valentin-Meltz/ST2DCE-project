@@ -1,0 +1,10 @@
+[
+  {
+    "name": "FAULT_ERROR_RATE",
+    "value": "0.30"
+  },
+  {
+    "name": "FAULT_LATENCY_MS",
+    "value": "1200"
+  }
+]

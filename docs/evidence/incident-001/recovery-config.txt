@@ -1,0 +1,4 @@
+pod/task-api-5b7d5c4644-khrpc
+{"FAULT_ERROR_RATE":"0","FAULT_LATENCY_MS":"0"}
+pod/task-api-5b7d5c4644-wvnz6
+{"FAULT_ERROR_RATE":"0","FAULT_LATENCY_MS":"0"}
