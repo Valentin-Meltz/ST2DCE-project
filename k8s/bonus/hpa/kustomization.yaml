@@ -1,0 +1,8 @@
+# Optional autoscaling configuration for the existing Task API deployment.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: task-api
+
+resources:
+  - hpa.yaml

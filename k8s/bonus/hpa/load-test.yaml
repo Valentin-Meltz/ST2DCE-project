@@ -1,0 +1,124 @@
+# Bounded load test for the local Task API HPA demonstration.
+# Run separately from the HPA deployment.
+apiVersion: batch/v1
+kind: Job
+
+metadata:
+  name: task-api-load-test
+  namespace: monitoring
+  labels:
+    app: task-api-load-test
+
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 180
+  ttlSecondsAfterFinished: 1800
+
+  template:
+    metadata:
+      labels:
+        app: task-api-load-test
+
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+
+      containers:
+        - name: load-generator
+          image: curlimages/curl:8.12.1
+          imagePullPolicy: IfNotPresent
+
+          env:
+            - name: TARGET_URL
+              value: "http://task-api.task-api.svc.cluster.local/tasks"
+
+            - name: WORKERS
+              value: "8"
+
+            - name: DURATION
+              value: "120"
+
+          resources:
+            requests:
+              cpu: 100m
+              memory: 32Mi
+            limits:
+              cpu: 1000m
+              memory: 128Mi
+
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+
+          command:
+            - /bin/sh
+            - -c
+            - |
+              set -eu
+
+              echo "Starting Task API load test"
+              echo "Target: $TARGET_URL"
+              echo "Workers: $WORKERS"
+              echo "Duration: $DURATION seconds"
+              echo "Start time: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+              if ! curl -fsS --max-time 5 \
+                -o /dev/null "$TARGET_URL"; then
+                echo "Target API is unreachable"
+                exit 1
+              fi
+
+              END_TIME=$(($(date +%s) + DURATION))
+
+              worker() {
+                worker_id="$1"
+                success=0
+                failed=0
+
+                while [ "$(date +%s)" -lt "$END_TIME" ]; do
+                  if curl -fsS \
+                    --connect-timeout 2 \
+                    --max-time 5 \
+                    -o /dev/null \
+                    "$TARGET_URL" 2>/dev/null; then
+                    success=$((success + 1))
+                  else
+                    failed=$((failed + 1))
+                  fi
+
+                  sleep 0.02
+                done
+
+                echo "Worker $worker_id: success=$success failed=$failed"
+
+                [ "$success" -gt 0 ]
+              }
+
+              pids=""
+              worker_id=1
+
+              while [ "$worker_id" -le "$WORKERS" ]; do
+                worker "$worker_id" &
+                pids="$pids $!"
+                worker_id=$((worker_id + 1))
+              done
+
+              result=0
+
+              for pid in $pids; do
+                wait "$pid" || result=1
+              done
+
+              echo "End time: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+              echo "Load test finished"
+
+              exit "$result"

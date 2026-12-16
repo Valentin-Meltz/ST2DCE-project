@@ -1,0 +1,15 @@
+Starting Task API load test
+Target: http://task-api.task-api.svc.cluster.local/tasks
+Workers: 8
+Duration: 120 seconds
+Start time: 2026-12-16T00:45:24Z
+Worker 1: success=4485 failed=0
+Worker 5: success=4479 failed=0
+Worker 7: success=4465 failed=0
+Worker 8: success=4479 failed=0
+Worker 6: success=4482 failed=0
+Worker 3: success=4482 failed=0
+Worker 2: success=4494 failed=0
+Worker 4: success=4485 failed=0
+End time: 2026-12-16T00:47:24Z
+Load test finished
