@@ -36,15 +36,83 @@ The Task API development environment must be running.
 
 ## 4. Installation
 
-From the repository root:
+The monitoring stack requires the development environment
+provisioned by Terraform.
 
-    ./infra/env.sh up dev
-    kind export kubeconfig --name st2dce-dev
-    kubectl config use-context kind-st2dce-dev
-    ./monitoring/scripts/install.sh
+Follow the [local deployment procedure](../README.md#deploy-locally)
+to provision the cluster and deploy Task API and PostgreSQL.
 
-Helm chart versions are pinned in monitoring/versions.env.
+### Kubernetes context
 
+Terraform generates a dedicated kubeconfig file for each
+development environment.
+
+From the repository root, run the following commands in every
+terminal used for monitoring or incident management:
+
+```bash
+export KUBECONFIG="$PWD/infra/kubeconfig-st2dce-dev"
+kubectl config current-context
+```
+
+Expected output:
+
+```text
+kind-st2dce-dev
+```
+
+Verify that the cluster is reachable and the application is ready:
+
+```bash
+kubectl get nodes
+kubectl -n task-api get pods
+kubectl -n task-api rollout status deployment/task-api
+```
+
+All nodes must be ready and both application replicas must
+be available before installing the monitoring stack.
+
+Stop the procedure if the Kubernetes context differs from
+`kind-st2dce-dev`.
+
+Using the dedicated kubeconfig keeps the development environment
+isolated from the user's default Kubernetes configuration.
+
+### Install the monitoring stack
+
+```bash
+./monitoring/scripts/install.sh
+```
+
+The installation script performs the following operations:
+
+1. Checks the application deployment and required dependencies.
+2. Configures the Helm repositories.
+3. Installs Prometheus, Grafana and Alertmanager.
+4. Configures application metrics collection.
+5. Applies the alert rules.
+6. Installs Loki.
+7. Installs Alloy.
+8. Configures the Grafana Loki datasource.
+9. Generates and installs the Task API dashboard.
+
+Helm chart versions are pinned in
+[versions.env](versions.env).
+
+Expected output:
+
+```text
+INSTALLATION COMPLETED
+```
+
+Verify the monitoring workloads:
+
+```bash
+kubectl -n monitoring get pods
+```
+
+Wait for the monitoring components to become ready before
+starting the port-forwards.
 ## 5. Accessing the stack
 
 Run:
