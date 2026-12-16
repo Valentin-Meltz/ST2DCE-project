@@ -1,0 +1,762 @@
+TASK API - HPA OBSERVATION
+Context: kind-st2dce-dev
+Namespace: task-api
+Duration: 420 seconds
+Interval: 10 seconds
+Started: 2026-12-16T00:44:07Z
+
+=== DEPLOYED IMAGE ===
+ghcr.io/valentin-meltz/task-api:81fd489bff9cf38cc834c55aea0f913c562305d2
+
+==================================================
+Timestamp: 2026-12-16T00:44:07Z
+CPU utilization: 10% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           42Mi            
+task-api-5b7d5c4644-khrpc   5m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:44:17Z
+CPU utilization: 10% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           42Mi            
+task-api-5b7d5c4644-khrpc   5m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:44:27Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           42Mi            
+task-api-5b7d5c4644-khrpc   5m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:44:37Z
+CPU utilization: 10% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           42Mi            
+task-api-5b7d5c4644-khrpc   6m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:44:48Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           42Mi            
+task-api-5b7d5c4644-khrpc   6m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:44:58Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           42Mi            
+task-api-5b7d5c4644-khrpc   6m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:45:08Z
+CPU utilization: 12% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           42Mi            
+task-api-5b7d5c4644-khrpc   5m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:45:18Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           42Mi            
+task-api-5b7d5c4644-khrpc   5m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:45:28Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           42Mi            
+task-api-5b7d5c4644-khrpc   5m           45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:45:39Z
+CPU utilization: 10% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   56m          42Mi            
+task-api-5b7d5c4644-khrpc   33m          45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:45:49Z
+CPU utilization: 89% / 60%
+Current replicas: 2
+Desired replicas: 3
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2s    10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   56m          42Mi            
+task-api-5b7d5c4644-khrpc   33m          45Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:45:59Z
+CPU utilization: 89% / 60%
+Current replicas: 2
+Desired replicas: 3
+Available replicas: 3
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          12s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   71m          43Mi            
+task-api-5b7d5c4644-khrpc   65m          44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:46:09Z
+CPU utilization: 136% / 60%
+Current replicas: 3
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          6s    10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          22s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   46m          43Mi            
+task-api-5b7d5c4644-khrpc   50m          45Mi            
+task-api-5b7d5c4644-tg2sp   79m          36Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:46:19Z
+CPU utilization: 96% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          16s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          32s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   46m          43Mi            
+task-api-5b7d5c4644-khrpc   50m          45Mi            
+task-api-5b7d5c4644-tg2sp   79m          36Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:46:29Z
+CPU utilization: 96% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          27s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          43s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   60m          45Mi            
+task-api-5b7d5c4644-5f5n9   36m          44Mi            
+task-api-5b7d5c4644-khrpc   33m          45Mi            
+task-api-5b7d5c4644-tg2sp   47m          39Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:46:40Z
+CPU utilization: 77% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          37s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          53s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   37m          47Mi            
+task-api-5b7d5c4644-5f5n9   39m          44Mi            
+task-api-5b7d5c4644-khrpc   34m          45Mi            
+task-api-5b7d5c4644-tg2sp   36m          39Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:46:50Z
+CPU utilization: 73% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          47s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          63s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   37m          47Mi            
+task-api-5b7d5c4644-5f5n9   39m          44Mi            
+task-api-5b7d5c4644-khrpc   34m          45Mi            
+task-api-5b7d5c4644-tg2sp   36m          39Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:47:00Z
+CPU utilization: 73% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          57s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          73s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   44m          48Mi            
+task-api-5b7d5c4644-5f5n9   41m          44Mi            
+task-api-5b7d5c4644-khrpc   40m          45Mi            
+task-api-5b7d5c4644-tg2sp   43m          40Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:47:10Z
+CPU utilization: 84% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          67s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          83s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   42m          49Mi            
+task-api-5b7d5c4644-5f5n9   39m          43Mi            
+task-api-5b7d5c4644-khrpc   39m          45Mi            
+task-api-5b7d5c4644-tg2sp   45m          41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:47:20Z
+CPU utilization: 82% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          78s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          94s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   42m          49Mi            
+task-api-5b7d5c4644-5f5n9   39m          43Mi            
+task-api-5b7d5c4644-khrpc   39m          45Mi            
+task-api-5b7d5c4644-tg2sp   45m          41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:47:31Z
+CPU utilization: 82% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE    IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          88s    10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h    10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h    10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          104s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   37m          50Mi            
+task-api-5b7d5c4644-5f5n9   38m          43Mi            
+task-api-5b7d5c4644-khrpc   35m          44Mi            
+task-api-5b7d5c4644-tg2sp   39m          41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:47:41Z
+CPU utilization: 74% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE    IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          98s    10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h    10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h    10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          114s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   20m          50Mi            
+task-api-5b7d5c4644-5f5n9   27m          44Mi            
+task-api-5b7d5c4644-khrpc   26m          44Mi            
+task-api-5b7d5c4644-tg2sp   19m          41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:47:51Z
+CPU utilization: 46% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE    IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          108s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h    10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h    10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2m4s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   20m          50Mi            
+task-api-5b7d5c4644-5f5n9   27m          44Mi            
+task-api-5b7d5c4644-khrpc   26m          44Mi            
+task-api-5b7d5c4644-tg2sp   19m          41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:48:01Z
+CPU utilization: 46% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          118s    10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2m14s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   6m           50Mi            
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   5m           44Mi            
+task-api-5b7d5c4644-tg2sp   6m           41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:48:11Z
+CPU utilization: 11% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          2m8s    10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2m24s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   6m           50Mi            
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+task-api-5b7d5c4644-tg2sp   5m           41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:48:22Z
+CPU utilization: 11% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          2m19s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2m35s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   6m           50Mi            
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+task-api-5b7d5c4644-tg2sp   5m           41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:48:32Z
+CPU utilization: 11% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          2m29s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2m45s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   5m           50Mi            
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   5m           44Mi            
+task-api-5b7d5c4644-tg2sp   5m           41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:48:42Z
+CPU utilization: 10% / 60%
+Current replicas: 4
+Desired replicas: 4
+Available replicas: 4
+
+NAME                        READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          2m39s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Running   0          2m55s   10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   4m           50Mi            
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   4m           44Mi            
+task-api-5b7d5c4644-tg2sp   4m           41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:48:52Z
+CPU utilization: 8% / 60%
+Current replicas: 4
+Desired replicas: 3
+Available replicas: 3
+
+NAME                        READY   STATUS        RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running       0          2m49s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running       0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running       0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-tg2sp   1/1     Terminating   0          3m5s    10.244.0.39   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   4m           50Mi            
+task-api-5b7d5c4644-5f5n9   4m           44Mi            
+task-api-5b7d5c4644-khrpc   4m           44Mi            
+task-api-5b7d5c4644-tg2sp   4m           41Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:49:02Z
+CPU utilization: 8% / 60%
+Current replicas: 4
+Desired replicas: 3
+Available replicas: 3
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          3m    10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   4m           50Mi            
+task-api-5b7d5c4644-5f5n9   4m           44Mi            
+task-api-5b7d5c4644-khrpc   4m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:49:13Z
+CPU utilization: 8% / 60%
+Current replicas: 3
+Desired replicas: 3
+Available replicas: 3
+
+NAME                        READY   STATUS    RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   1/1     Running   0          3m10s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5dqvd   7m           44Mi            
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   4m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:49:23Z
+CPU utilization: 10% / 60%
+Current replicas: 3
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS      RESTARTS   AGE     IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5dqvd   0/1     Completed   0          3m20s   10.244.0.40   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-5f5n9   1/1     Running     0          35h     10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running     0          35h     10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:49:33Z
+CPU utilization: 12% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:49:43Z
+CPU utilization: 12% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   5m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:49:53Z
+CPU utilization: 10% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:50:04Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:50:14Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:50:24Z
+CPU utilization: 12% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:50:34Z
+CPU utilization: 12% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   6m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:50:44Z
+CPU utilization: 12% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   6m           44Mi            
+task-api-5b7d5c4644-khrpc   5m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:50:55Z
+CPU utilization: 11% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   5m           44Mi            
+
+==================================================
+Timestamp: 2026-12-16T00:51:05Z
+CPU utilization: 10% / 60%
+Current replicas: 2
+Desired replicas: 2
+Available replicas: 2
+
+NAME                        READY   STATUS    RESTARTS   AGE   IP            NODE                       NOMINATED NODE   READINESS GATES
+task-api-5b7d5c4644-5f5n9   1/1     Running   0          35h   10.244.0.32   st2dce-dev-control-plane   <none>           <none>
+task-api-5b7d5c4644-khrpc   1/1     Running   0          35h   10.244.0.29   st2dce-dev-control-plane   <none>           <none>
+
+NAME                        CPU(cores)   MEMORY(bytes)   
+task-api-5b7d5c4644-5f5n9   5m           44Mi            
+task-api-5b7d5c4644-khrpc   5m           44Mi            
+
+
+=== FINAL HPA STATUS ===
+Name:                                                  task-api
+Namespace:                                             task-api
+Labels:                                                app=task-api
+Annotations:                                           <none>
+CreationTimestamp:                                     Wed, 16 Dec 2026 01:38:47 +0100
+Reference:                                             Deployment/task-api
+Metrics:                                               ( current / target )
+  resource cpu on pods  (as a percentage of request):  10% (5m) / 60%
+Min replicas:                                          2
+Max replicas:                                          4
+Behavior:
+  Scale Up:
+    Stabilization Window: 0 seconds
+    Select Policy: Max
+    Policies:
+      - Type: Pods  Value: 2  Period: 30 seconds
+  Scale Down:
+    Stabilization Window: 60 seconds
+    Select Policy: Max
+    Policies:
+      - Type: Pods  Value: 1  Period: 30 seconds
+Deployment pods:    2 current / 2 desired
+Conditions:
+  Type            Status  Reason            Message
+  ----            ------  ------            -------
+  AbleToScale     True    ReadyForNewScale  recommended size matches current size
+  ScalingActive   True    ValidMetricFound  the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooFewReplicas    the desired replica count is less than the minimum replica count
+  ScaledToZero    False   NotScaledToZero   the HPA controller did not scale the workload to zero
+Events:
+  Type    Reason             Age    From                       Message
+  ----    ------             ----   ----                       -------
+  Normal  SuccessfulRescale  5m28s  horizontal-pod-autoscaler  New size: 3; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  5m12s  horizontal-pod-autoscaler  New size: 4; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  2m27s  horizontal-pod-autoscaler  New size: 3; reason: All metrics below target
+  Normal  SuccessfulRescale  117s   horizontal-pod-autoscaler  New size: 2; reason: All metrics below target
+
+=== HPA EVENTS ===
+LAST SEEN   TYPE     REASON              OBJECT                             MESSAGE
+5m28s       Normal   SuccessfulRescale   horizontalpodautoscaler/task-api   New size: 3; reason: cpu resource utilization (percentage of request) above target
+5m12s       Normal   SuccessfulRescale   horizontalpodautoscaler/task-api   New size: 4; reason: cpu resource utilization (percentage of request) above target
+2m27s       Normal   SuccessfulRescale   horizontalpodautoscaler/task-api   New size: 3; reason: All metrics below target
+117s        Normal   SuccessfulRescale   horizontalpodautoscaler/task-api   New size: 2; reason: All metrics below target
+
+Observation completed.
+Log file: docs/evidence/hpa/observation-20261216T004407Z.log
+CSV file: docs/evidence/hpa/scaling-20261216T004407Z.csv
